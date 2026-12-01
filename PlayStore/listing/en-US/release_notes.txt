@@ -1,8 +1,9 @@
 New in Lodestar 1.1:
-• Events calendar: meteor showers, eclipses, conjunctions and more, with where to look
-• Comets and bright asteroids as targets, with the tail direction
-• GoTo mounts over Wi-Fi: OnStep/LX200, NexStar/SynScan, Alpaca, Sky-Watcher AZ-GTi
+• Events: meteor showers, eclipses, conjunctions, Jupiter's moons and Red Spot
+• Comets and bright asteroids
+• Wi-Fi GoTo: OnStep/LX200, NexStar/SynScan, Alpaca, Sky-Watcher
+• Camera profiles, fisheye lenses and a 48-hour sky preview in Aim
+• Sky quality, alignment finder, session log, list import
 • Mosaic, star-trail and time-lapse planners
-• Record your site's skyline for true rise and set times
-• A home-screen widget for tonight
-• Optional: satellite passes, Starlink streak warnings, cloud forecast
+• Widgets, Wear OS Aim page, Quick Settings tiles, red torch
+• Optional: satellite passes, ISS transits, cloud forecast, terrain

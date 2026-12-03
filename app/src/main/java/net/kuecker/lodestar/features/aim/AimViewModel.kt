@@ -118,6 +118,13 @@ class AimViewModel(val app: AppModel, private val preferences: SharedPreferences
         private set
 
     /**
+     * Whether the cards and the buttons at the bottom are slid out of the way, so the reticle and the sky behind them
+     * can be seen. Kept here, not in the display, so it survives the display turning with the phone.
+     */
+    var isPanelHidden: Boolean by mutableStateOf(false)
+        private set
+
+    /**
      * The screen's right and up in device coordinates. Phones stay in portrait (the default); on large screens the
      * display can rotate. [SkyOverlayView] keeps it current; [runLoop] needs it for the HUD rotation, and anything
      * that expresses a direction on the screen from device or mount axes (the guidance arrow) can use it too.
@@ -370,6 +377,19 @@ class AimViewModel(val app: AppModel, private val preferences: SharedPreferences
     /** Shows or hides the time bar. Hiding it does not end a preview; the chip at the top does that. */
     fun toggleTimeBar() {
         isTimeBarOpen = !isTimeBarOpen
+    }
+
+    // Panels
+
+    /**
+     * Slides the cards and the buttons out of the way, or brings them back. Nothing they show stops: a preview, a
+     * mosaic or a followed satellite goes on, the arrow still leads to it, and a preview keeps its chip at the top.
+     * While they are away there is no stack of panels for the arrow to keep clear of; the readout publishes its place
+     * again when it is back.
+     */
+    fun togglePanel() {
+        isPanelHidden = !isPanelHidden
+        if (isPanelHidden) hudPanels = null
     }
 
     /** Moves the previewed moment by [step], from now when the sky is live; a step back to now ends the preview. */

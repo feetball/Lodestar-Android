@@ -14,7 +14,7 @@ android {
         minSdk = 30
         targetSdk = 36
         // Play wants a version code no bundle of the listing has used: the phone app's, plus one million.
-        versionCode = 1_000_004
+        versionCode = 1_000_005
         versionName = "1.1"
     }
 
